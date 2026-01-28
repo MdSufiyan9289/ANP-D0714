@@ -1,0 +1,15 @@
+# ---------- Frontend (React) ----------
+Quiz_Exam_Front_End/node_modules
+Quiz_Exam_Front_End/build
+Quiz_Exam_Front_End/.env
+
+# ---------- Backend (All Microservices) ----------
+Quiz_Exam_Back_End/**/target
+Quiz_Exam_Back_End/**/.env
+Quiz_Exam_Back_End/**/*.log
+
+# ---------- Common ----------
+*.log
+.DS_Store
+.idea
+.vscode

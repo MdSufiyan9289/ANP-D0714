@@ -1,0 +1,57 @@
+/**@type {import('tailwindcss').Config} */
+export default {
+  content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
+  theme: {
+    extend: {
+      fontFamily: {
+        body: ["Poppins"],
+        sans: ["Poppins", "sans-serif"],
+        header: ["Meriweather"],
+      },
+      colors: {
+        dark: "#023e8a",
+        light: "#007eff",
+        primary: {
+          50: "#ebf9ff",
+          100: "#d2f1ff",
+          200: "#afe8ff",
+          300: "#78dcff",
+          400: "#39c5ff",
+          500: "#0ba2ff",
+          600: "#007eff",
+          700: "#0065ff",
+          800: "#0053d4",
+          900: "#023e8a",
+          950: "#072e64",
+        },
+        pinegreen: {
+          50: "#edfffb",
+          100: "#c2fff6",
+          200: "#86ffee",
+          300: "#41ffe5",
+          400: "#0af7d5",
+          500: "#00dabd",
+          600: "#00b09c",
+          700: "#008c7d",
+          800: "#01796f",
+          900: "#075a53",
+          950: "#003836",
+        },
+        danube: {
+          50: "#f3f7fb",
+          100: "#e3eff6",
+          200: "#cee3ef",
+          300: "#add0e3",
+          400: "#85b8d5",
+          500: "#689fc9",
+          600: "#5588bb",
+          700: "#4a75ab",
+          800: "#41618c",
+          900: "#385170",
+          950: "#263345",
+        },
+      },
+    },
+  },
+  plugins: [],
+};
